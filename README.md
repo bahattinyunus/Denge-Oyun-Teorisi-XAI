@@ -448,3 +448,7 @@ Bu proje [MIT Lisansı](LICENSE) kapsamında açık kaynak olarak lisanslanmış
 <b>♟️ Denge-Oyun-Teorisi-XAI • Arat Research</b><br/>
 <i>"Hakikat, denge noktasında şeffaflaşır."</i>
 </div>
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
